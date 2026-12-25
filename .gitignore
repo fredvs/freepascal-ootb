@@ -20,7 +20,6 @@
 *.obj
 *.asm
 *.rsj
-*.res
 *.orig
 *.rej
 *.patch
